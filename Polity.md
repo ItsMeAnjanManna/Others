@@ -742,11 +742,15 @@ During a National Emergency, the enforcement of certain Fundamental Rights may b
 
 The Supreme Court and High Courts can issue five types of writs:
 
-- Habeas Corpus
-- Mandamus
-- Prohibition
-- Certiorari
-- Quo Warranto
+- ***Habeas Corpus (Show me the person):*** If someone is arrested or jailed illegally, the court orders the police to bring that person to court. If the arrest is not legal, the court sets them free.
+
+- ***Mandamus (We command):*** When a government officer or authority refuses to do a job the law says they must do, the court orders them to do it.
+
+- ***Prohibition (Stop):*** A higher court tells a lower court: "Stop hearing this case — you don't have the power to decide it."
+
+- ***Certiorari (Cancel it):*** When a lower court has already made a wrong decision (because it had no power or made a big legal mistake), the higher court cancels that decision.
+
+- ***Quo Warranto (By what authority?):*** If someone is sitting in a government job they have no right to hold, any citizen can ask the court to remove them.
 
 **9. Subject to Constitutional Amendments**
 
